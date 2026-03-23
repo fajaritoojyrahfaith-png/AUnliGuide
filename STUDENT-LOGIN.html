@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUnliGuide - Login/Register</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5fff5;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .card {
+      background: #e8f5e9;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      width: 300px;
+      text-align: center;
+    }
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #66bb6a;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #388e3c;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>🔑 Login / Register</h2>
+    <input type="text" id="studentId" placeholder="Student ID">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <button onclick="register()">Register</button>
+  </div>
+
+  <script>
+    // Simulated "database" using localStorage
+    function register() {
+      const id = document.getElementById('studentId').value;
+      const pw = document.getElementById('password').value;
+
+      if (id && pw) {
+        localStorage.setItem('studentId', id);
+        localStorage.setItem('password', pw);
+        alert('Registration successful! You can now log in.');
+      } else {
+        alert('Please enter both Student ID and Password.');
+      }
+    }
+
+    function login() {
+      const id = document.getElementById('studentId').value;
+      const pw = document.getElementById('password').value;
+
+      const savedId = localStorage.getItem('studentId');
+      const savedPw = localStorage.getItem('password');
+
+      if (id === savedId && pw === savedPw) {
+        // If already registered, go straight to dashboard
+        window.location.href = 'dashboard.html';
+      } else {
+        alert('Invalid login. Please register first.');
+      }
+    }
+
+    // Auto-redirect if already registered
+    window.onload = function() {
+      if (localStorage.getItem('studentId') && localStorage.getItem('password')) {
+        // User already registered → go to homepage/dashboard
+        window.location.href = 'dashboard.html';
+      }
+    }
+  </script>
+</body>
+</html>

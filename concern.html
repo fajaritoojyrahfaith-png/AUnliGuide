@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUnliGuide - Submit Concern</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5fff5;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .form-container {
+      background: #e8f5e9;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+      width: 400px;
+    }
+    h2 {
+      color: #2e7d32;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      color: #1b5e20;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #a5d6a7;
+      border-radius: 8px;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+    button {
+      background: #66bb6a;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+      margin-top: 15px;
+      width: 100%;
+    }
+    button:hover {
+      background: #388e3c;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>📝 Submit a Concern</h2>
+    <form id="concern-form">
+      <label for="student-id">Student ID</label>
+      <input type="text" id="student-id" name="student-id" placeholder="Enter your Student ID" required>
+
+      <label for="category">Category</label>
+      <select id="category" name="category" required>
+        <option value="">-- Select Category --</option>
+        <option value="academic">Academic</option>
+        <option value="facilities">Facilities</option>
+        <option value="services">Services</option>
+      </select>
+
+      <label for="details">Concern Details</label>
+      <textarea id="details" name="details" placeholder="Describe your concern..." required></textarea>
+
+      <button type="submit">Submit Concern</button>
+    </form>
+  </div>
+
+  <script>
+    const concernForm = document.getElementById("concern-form");
+
+    concernForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const studentId = document.getElementById("student-id").value;
+      const category = document.getElementById("category").value;
+      const details = document.getElementById("details").value;
+
+      alert("Concern submitted!\n\nStudent ID: " + studentId +
+            "\nCategory: " + category +
+            "\nDetails: " + details);
+
+      // Redirect back to dashboard after submission
+      window.location.href = "dashboard.html";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUnliGuide - Home</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5fff5;
+      margin: 0;
+    }
+    header {
+      background: linear-gradient(90deg, #2e7d32, #66bb6a);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      border-radius: 0 0 20px 20px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #a5d6a7;
+      padding: 10px;
+      border-radius: 0 0 15px 15px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #1b5e20;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #004d40;
+      transition: 0.3s;
+    }
+    .container {
+      padding: 20px;
+    }
+    .card {
+      background: #e8f5e9;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #2e7d32;
+    }
+    button {
+      background: #66bb6a;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #388e3c;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌐 Welcome to AUnliGuide</h1>
+    <p>Andres Bonifacio Campus Digital Support System</p>
+  </header>
+
+  <nav>
+    <a href="student-login.html">Login/Register</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>📢 Announcements</h2>
+      <p>Stay updated with campus-exclusive news and updates.</p>
+      <button onclick="window.location.href='announcements.html'">View Announcements</button>
+    </div>
+
+    <div class="card">
+      <h2>🎉 Events</h2>
+      <p>Check upcoming campus activities and schedules.</p>
+      <button onclick="window.location.href='events.html'">See Events</button>
+    </div>
+<!-- FAQ Section -->
+<section id="faq" class="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item">
+    <h3>What is AUnliGuide?</h3>
+    <p>AUnliGuide is your go-to resource for unlimited guides on various topics, providing you with easy-to-follow instructions and tips.</p>
+  </div>
+  <div class="faq-item">
+    <h3>How do I create an account?</h3>
+    <p>You can create an account by clicking the "Register" button on the landing page and filling out the required information.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Is there a fee to use AUnliGuide?</h3>
+    <p>No, AUnliGuide is completely free to use!</p>
+  </div>
+  <div class="faq-item">
+    <h3>How can I contact support?</h3>
+    <p>You can reach our support team through the "Contact Us" page available in the footer.</p>
+  </div>
+</section>
+
+    <div class="card">
+      <h2>❓ FAQ</h2>
+      <p>Find answers to common academic and campus-related questions.</p>
+      <button onclick="window.location.href='faq.html'">Go to FAQ</button>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUnliGuide - Campus Events</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5fff5;
+      margin: 0;
+    }
+    header {
+      background: linear-gradient(90deg, #2e7d32, #66bb6a);
+      color: white;
+      padding: 15px;
+      text-align: center;
+      border-radius: 0 0 20px 20px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #a5d6a7;
+      padding: 10px;
+      border-radius: 0 0 15px 15px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #1b5e20;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #004d40;
+      transition: 0.3s;
+    }
+    .container {
+      padding: 20px;
+    }
+    .event {
+      background: #e8f5e9;
+      border-radius: 15px;
+      padding: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #2e7d32;
+    }
+    .filter-buttons {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .filter-buttons button {
+      background: #66bb6a;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 8px;
+      color: white;
+      cursor: pointer;
+      margin: 5px;
+    }
+    .filter-buttons button:hover {
+      background: #388e3c;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎉 Campus Events</h1>
+    <p>Stay updated with upcoming activities</p>
+  </header>
+
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="student-login.html">Logout</a>
+  </nav>
+
+  <div class="container">
+    <div class="filter-buttons">
+      <button onclick="filterEvents('all')">All</button>
+      <button onclick="filterEvents('academic')">Academic</button>
+      <button onclick="filterEvents('social')">Social</button>
+      <button onclick="filterEvents('services')">Services</button>
+    </div>
+
+    <div class="event academic">
+      <h2>Academic: Research Defense</h2>
+      <p>Date: March 17, 2026</p>
+      <p>Join the ICT department’s annual research showcasing student projects.</p>
+    </div>
+
+    <div class="event social">
+      <h2>Social: GALA night</h2>
+      <p>Date: March 11 , 2026</p>
+      <p>A night of fun, fancy dresses, and performances by student organizations.</p>
+    </div>
+
+    <div class="event services">
+      <h2>Services: Career Fair</h2>
+      <p>Date: June 10, 2026</p>
+      <p>Meet potential employers and explore internship opportunities.</p>
+    </div>
+
+    <div class="event academic">
+      <h2>Academic: Coding Bootcamp</h2>
+      <p>Date: July 1, 2026</p>
+      <p>Hands-on training in web and mobile app development.</p>
+    </div>
+  </div>
+
+  <script>
+    function filterEvents(category) {
+      const events = document.querySelectorAll('.event');
+      events.forEach(item => {
+        if (category === 'all') {
+          item.style.display = 'block';
+        } else {
+          item.style.display = item.classList.contains(category) ? 'block' : 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

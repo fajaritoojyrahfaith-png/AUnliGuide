@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUnliGuide - Student Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5fff5;
+      margin: 0;
+    }
+    header {
+      background: linear-gradient(90deg, #2e7d32, #66bb6a);
+      color: white;
+      padding: 15px;
+      text-align: center;
+      border-radius: 0 0 20px 20px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #a5d6a7;
+      padding: 10px;
+      border-radius: 0 0 15px 15px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #1b5e20;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #004d40;
+      transition: 0.3s;
+    }
+    .container {
+      padding: 20px;
+    }
+    .card {
+      background: #e8f5e9;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #2e7d32;
+    }
+    button {
+      background: #66bb6a;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #388e3c;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎓 Student Dashboard</h1>
+    <p>Welcome to AUnliGuide, Andres Bonifacio Campus</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="student-login.html">Logout</a>
+    <a href="announcements.html">Announcements</a>
+    <a href="events.html">Events</a>
+    <a href="concerns.html">Concerns</a>
+    <a href="staff.html">Staff Directory</a>
+    <a href="careers.html">Careers</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>📢 Announcements</h2>
+      <p>Filter by: Academic | Services | Maintenance</p>
+      <button onclick="window.location.href='announcements.html'">View All Announcements</button>
+    </div>
+
+    <div class="card">
+      <h2>🎉 Upcoming Events</h2>
+      <p>Stay updated with campus-exclusive activities.</p>
+      <button onclick="window.location.href='events.html'">See Events</button>
+    </div>
+
+    <div class="card">
+      <h2>📝 Submit a Concern</h2>
+      <p>Log issues for staff follow-up (academic, facilities, services).</p>
+      <button onclick="window.location.href='concerns.html'">Submit Concern</button>
+    </div>
+
+    <div class="card">
+      <h2>👩‍🏫 Staff Directory</h2>
+      <p>Find contact details of faculty and staff.</p>
+      <button onclick="window.location.href='staff.html'">View Directory</button>
+    </div>
+
+    <div class="card">
+      <h2>💼 Careers</h2>
+      <p>Explore job postings and opportunities within the campus.</p>
+      <button onclick="window.location.href='careers.html'">View Careers</button>
+    </div>
+  </div>
+</body>
+</html>
